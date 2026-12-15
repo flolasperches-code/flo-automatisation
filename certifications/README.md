@@ -3,7 +3,7 @@
 | Certification | Organisme | Date | Preuve |
 | --- | --- | --- | --- |
 | Claude 101 | Claude Academy (Anthropic) | 8 octobre 2026 | [Badge PDF](claude-academy-claude-101.pdf) · [Vérifier](https://academy.claude.com/verify/179b7ddc13bc9f8203112f4e5af5a42c) |
-| Objectif IA : initiez-vous à l'intelligence artificielle | Institut Montaigne et OpenClassrooms | _en cours_ | _lien à ajouter_ |
+| Objectif IA : initiez-vous à l'intelligence artificielle | Institut Montaigne et OpenClassrooms | 15 décembre 2026 | [Certificat PDF](openclassrooms-objectif-ia.pdf) (n° 1481456454) |
 | Notion Academy Essentials | Notion | _à venir_ | |
 | Make Academy (Foundation, Basics, Intermediate) | Make | _à venir_ | |
 | MOOC RGPD « l'Atelier RGPD » | CNIL | _à venir_ | |
