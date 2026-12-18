@@ -6,6 +6,7 @@
 | Objectif IA : initiez-vous à l'intelligence artificielle | Institut Montaigne et OpenClassrooms | 15 décembre 2026 | [Certificat PDF](openclassrooms-objectif-ia.pdf) (n° 1481456454) |
 | Intégrez l'IA générative dans votre quotidien | OpenClassrooms | 17 décembre 2026 | [Certificat PDF](openclassrooms-ia-generative-quotidien.pdf) (n° 3261241001) |
 | Initiez-vous à Linux | OpenClassrooms | 17 décembre 2026 | [Certificat PDF](openclassrooms-initiez-vous-linux.pdf) (n° 8205087827) |
+| Administrez un système Linux | OpenClassrooms | 18 décembre 2026 | [Certificat PDF](openclassrooms-administrez-systeme-linux.pdf) (n° 7885933124) |
 | Notion Academy Essentials | Notion | _à venir_ | |
 | Make Academy (Foundation, Basics, Intermediate) | Make | _à venir_ | |
 | MOOC RGPD « l'Atelier RGPD » | CNIL | _à venir_ | |
