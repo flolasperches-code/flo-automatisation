@@ -9,6 +9,7 @@
 | Administrez un système Linux | OpenClassrooms | 18 décembre 2026 | [Certificat PDF](openclassrooms-administrez-systeme-linux.pdf) (n° 7885933124) |
 | Introduction to Claude Cowork | Claude Academy (Anthropic) | 20 décembre 2026 | [Badge PDF](claude-academy-introduction-claude-cowork.pdf) · [Vérifier](https://academy.claude.com/verify/5b34932d8725c31244bb358c12e8f905) |
 | Apprenez les bases du langage Python | OpenClassrooms | 21 décembre 2026 | [Certificat PDF](openclassrooms-bases-python.pdf) (n° 2292119742) |
+| Prenez en main Airtable | OpenClassrooms | 26 décembre 2026 | [Certificat PDF](openclassrooms-prenez-en-main-airtable.pdf) (n° 7337731942) |
 | Notion Academy Essentials | Notion | _à venir_ | |
 | Make Academy (Foundation, Basics, Intermediate) | Make | _à venir_ | |
 | MOOC RGPD « l'Atelier RGPD » | CNIL | _à venir_ | |
